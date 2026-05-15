@@ -1,0 +1,217 @@
+case_id,image_path,reference_report,medgemma_report
+val_00110,/kaggle/input/datasets/simhadrisadaram/mimic-cxr-dataset/official_data_iccv_final/files/p13/p13303439/s53885176/837c2769-c747eb79-c73923fc-29fa11a1-7954345d.jpg,"Findings: PA and lateral views of the chest provided. There is no focal consolidation, effusion, or pneumothorax. The cardiomediastinal silhouette is normal. Imaged osseous structures are intact. No free air below the right hemidiaphragm is seen. Impression: No acute intrathoracic process.","FINDINGS:
+*   The heart size is normal.
+*   The mediastinum is unremarkable.
+*   The lungs are clear bilaterally.
+*   The costophrenic angles are sharp.
+*   No obvious bony abnormalities are seen.
+
+IMPRESSION:
+Normal chest X-ray."
+val_00333,/kaggle/input/datasets/simhadrisadaram/mimic-cxr-dataset/official_data_iccv_final/files/p19/p19845866/s54018390/a03600e3-6f4ea6f0-c413be5b-1dade32a-4447a53f.jpg,Findings: The lungs are clear without focal consolidation. No pleural effusion or pneumothorax is seen. The cardiac and mediastinal silhouettes are unremarkable. Impression: No acute cardiopulmonary process. No pneumothorax seen.,"FINDINGS:
+
+*   The heart size is within normal limits.
+*   The mediastinal contours are unremarkable.
+*   The lungs are clear bilaterally, without evidence of consolidation, pleural effusion, or pneumothorax.
+*   The bony structures of the chest wall appear intact.
+
+IMPRESSION:
+
+Normal chest X-ray."
+val_00185,/kaggle/input/datasets/simhadrisadaram/mimic-cxr-dataset/official_data_iccv_final/files/p15/p15535702/s54131635/53f0718a-32e130b0-ad4681fb-ee35f9b6-f73d5251.jpg,"Findings: PA and lateral views of the chest were reviewed. Normal heart, lungs, mediastinum and pleural surfaces. Impression: No radiographic evidence of pneumonia.","FINDINGS:
+
+*   The lungs appear clear bilaterally, with no obvious consolidation, effusions, or pneumothorax.
+*   The heart size is within normal limits.
+*   The mediastinum is unremarkable.
+*   The bony structures of the chest wall are intact.
+
+IMPRESSION:
+
+Normal chest X-ray."
+val_00076,/kaggle/input/datasets/simhadrisadaram/mimic-cxr-dataset/official_data_iccv_final/files/p12/p12183320/s59125943/6df82632-348a13df-d696e9ad-1f33b79e-86525aab.jpg,"Findings: PA and lateral views of the chest were provided demonstrating no focal consolidation, effusion or pneumothorax. The cardiomediastinal silhouette is normal. Bony structures are intact. There is no free air below the right hemidiaphragm. Impression: No acute intrathoracic process.","FINDINGS:
+
+*   The heart size is within normal limits.
+*   The mediastinal contours are unremarkable.
+*   The lungs are clear bilaterally, without evidence of consolidation, pleural effusion, or pneumothorax.
+*   The visualized bony structures are intact.
+
+IMPRESSION:
+
+Normal chest X-ray."
+val_00211,/kaggle/input/datasets/simhadrisadaram/mimic-cxr-dataset/official_data_iccv_final/files/p16/p16319384/s51991869/374b061d-8ac364d9-175a127c-5c6cff5a-98e8a57c.jpg,"Findings: PA and lateral views of the chest. Moderate cardiomegaly is unchanged. Calcification in the aortic knob is unchanged. Compared to study of ___, the pulmonary edema has resolved. There is no focal consolidation or pleural effusion or pneumothorax. There is mild scarring at the apices. Impression: No acute cardiopulmonary process. Moderate cardiomegaly.","FINDINGS:
+
+*   The heart size is normal.
+*   The mediastinum is unremarkable.
+*   The lungs are clear bilaterally, with no evidence of consolidation, pleural effusion, or pneumothorax.
+*   The bony structures are intact.
+*   There is some calcification of the aortic arch.
+
+IMPRESSION:
+
+Normal chest X-ray."
+val_00199,/kaggle/input/datasets/simhadrisadaram/mimic-cxr-dataset/official_data_iccv_final/files/p16/p16030469/s53444094/f5749890-f4250cdd-2292cfd3-615f2be0-8af3bc3a.jpg,Findings: Impression: No previous images. Low lung volumes accentuate the transverse diameter of the heart. No evidence of acute pneumonia or old tuberculous disease.,"FINDINGS:
+
+*   **Central Venous Catheter:** A central venous catheter is present, likely a dual-lumen catheter, with the lumens terminating in the superior vena cava.
+*   **Heart Size:** The heart size appears to be mildly enlarged.
+*   **Lung Fields:** The lung fields are relatively clear, with no obvious consolidation, pleural effusion, or pneumothorax.
+*   **Mediastinum:** The mediastinum appears within normal limits.
+*   **Bones:** The visualized bony structures appear intact.
+
+IMPRESSION:
+
+*   Central venous catheter in place.
+*   Mild cardiomegaly.
+*   No acute pulmonary pathology identified.
+
+This is a general interpretation based on the provided image. A more detailed assessment would require clinical correlation and potentially additional imaging."
+val_00042,/kaggle/input/datasets/simhadrisadaram/mimic-cxr-dataset/official_data_iccv_final/files/p11/p11134683/s51942946/30e1c508-1a2ca634-02f30afb-06fc43a9-d7eac519.jpg,Findings: No focal consolidation is seen. Biapical pleural thickening is noted. No pleural effusion or pneumothorax is seen. The cardiac silhouette is top-normal. The aorta is calcified and tortuous. Old posterior lateral left ninth rib fracture was better seen on prior x-ray. Impression: No acute cardiopulmonary process.,"FINDINGS:
+
+*   **Heart Size:** The heart size appears within normal limits.
+*   **Mediastinum:** The mediastinum is unremarkable.
+*   **Lungs:** The lungs are clear bilaterally, with no evidence of consolidation, pleural effusion, or pneumothorax.
+*   **Bones:** The visualized bony structures are unremarkable.
+*   **Other:** There are multiple metallic densities in the upper chest, likely related to surgical hardware.
+
+IMPRESSION:
+
+No acute cardiopulmonary abnormalities identified."
+val_00260,/kaggle/input/datasets/simhadrisadaram/mimic-cxr-dataset/official_data_iccv_final/files/p17/p17667438/s58897524/6096e9b5-86463a35-ae11e747-b6c244b6-e79d1436.jpg,Findings: The lungs are clear without focal consolidation. No pleural effusion or pneumothorax is seen. The cardiac and mediastinal silhouettes are unremarkable. Impression: No acute cardiopulmonary process.,"FINDINGS:
+*   The heart size is within normal limits.
+*   The mediastinal contours are unremarkable.
+*   The lungs are clear bilaterally, without evidence of consolidation, pleural effusion, or pneumothorax.
+*   The visualized bony structures are intact.
+
+IMPRESSION:
+Normal chest X-ray."
+val_00209,/kaggle/input/datasets/simhadrisadaram/mimic-cxr-dataset/official_data_iccv_final/files/p16/p16306599/s50173042/b3e3432f-8de35a57-84779127-6d36d4db-a8e9317f.jpg,"Findings: Single AP upright portable view of the chest was obtained. The right costophrenic angle is not fully included on the image. Given this, no definite focal consolidation is seen. There is left base atelectasis. No large pleural effusion or evidence of pneumothorax is seen. The cardiac silhouette is top normal to mildly enlarged. The aorta is somewhat tortuous. No overt pulmonary edema is seen. Impression: Left costophrenic angle not fully included on the image. Otherwise, aside from top normal to mildly enlarged cardiac silhouette, no acute cardiopulmonary process seen.","FINDINGS:
+
+*   The heart size appears to be mildly enlarged (cardiomegaly).
+*   The mediastinum is unremarkable.
+*   The lungs are clear bilaterally, with no evidence of consolidation, pleural effusion, or pneumothorax.
+*   The bony structures are intact.
+*   The patient is in a portable position, which can sometimes lead to suboptimal visualization of the lung bases.
+
+IMPRESSION:
+
+Mild cardiomegaly. No acute pulmonary pathology identified."
+val_00025,/kaggle/input/datasets/simhadrisadaram/mimic-cxr-dataset/official_data_iccv_final/files/p10/p10595724/s56038252/3e690aea-3a937250-0a43c974-010eeb6a-f84953b2.jpg,Findings: Impression: No acute intrathoracic process.,"FINDINGS:
+
+*   The heart size is within normal limits.
+*   The mediastinal contours are unremarkable.
+*   The lungs are clear bilaterally, without evidence of consolidation, pleural effusion, or pneumothorax.
+*   The bony structures of the chest wall appear intact.
+
+IMPRESSION:
+
+Normal chest X-ray."
+val_00118,/kaggle/input/datasets/simhadrisadaram/mimic-cxr-dataset/official_data_iccv_final/files/p13/p13356814/s52613722/b9e0794f-128bc11f-687abd02-c3068507-8bd8cb3e.jpg,"Findings: Impression: Compared to prior chest radiographs ___ through ___ at 07:32. Left lower lobe collapse between ___ and ___ and is still airless. Right middle lobe collapse between ___ and ___ venous partially re-expanded. Most likely explanation is mucous retention, but CT scanning would be required for confirmation or other explanation. Upper lungs are clear. Moderate cardiomegaly stable. Small pleural effusions are likely, but these are secondary to the atelectasis, not the cause. No pneumothorax.","FINDINGS:
+
+*   **Heart Size:** The heart size appears to be mildly enlarged.
+*   **Lung Fields:** There is some increased opacity in the right lower lung field, which could represent atelectasis, consolidation, or other pathology. The left lung appears relatively clear.
+*   **Mediastinum:** The mediastinum appears unremarkable.
+*   **Bones:** There is a deformity of the right shoulder, which could be due to a fracture or other bone pathology.
+*   **Other:** There is some increased density in the right lower lung field.
+
+IMPRESSION:
+
+*   Right lower lung field opacity, potentially representing atelectasis, consolidation, or other pathology. Further evaluation with a CT scan may be warranted to determine the etiology.
+*   Mild cardiomegaly.
+*   Deformity of the right shoulder."
+val_00237,/kaggle/input/datasets/simhadrisadaram/mimic-cxr-dataset/official_data_iccv_final/files/p17/p17063660/s51468217/e8d69f7c-a0a4aaaf-1fffa003-792382cb-c70f248e.jpg,"Findings: The lungs are clear without focal consolidation. No pleural effusion or pneumothorax is seen. The cardiac and mediastinal silhouettes are normal. There is a rounded radiopaque structure with the appearance of the ring seen projecting over the left upper quadrant on the frontal view, not included on the lateral view. Impression: Rounded radiopaque structure with the appearance of a ring projects over the left upper quadrant on the frontal view, not seen/included on the lateral view.","FINDINGS:
+*   The heart size is within normal limits.
+*   The mediastinal contours are unremarkable.
+*   The lungs are clear bilaterally, without evidence of focal consolidation, pleural effusion, or pneumothorax.
+*   The visualized bony structures are intact.
+*   There is a radiopaque object in the upper abdomen, likely a coin.
+
+IMPRESSION:
+No acute cardiopulmonary abnormalities identified."
+val_00328,/kaggle/input/datasets/simhadrisadaram/mimic-cxr-dataset/official_data_iccv_final/files/p19/p19580750/s52799543/31c50e15-4a244cac-11d33a37-6e57019b-63c5858f.jpg,Findings: ___ CT torso Impression: Lungs are fully expanded and clear. No pleural abnormalities. Mild cardiomegaly. Cardiomediastinal and hilar silhouettes are normal. A left pectoral pacemaker with right atrial and right ventricular leads is unchanged. RECOMMENDATION(S): No evidence of intrathoracic metastasis.,"FINDINGS:
+
+*   **Cardiomegaly:** The heart appears enlarged, which is evident from its increased size relative to the chest cavity.
+*   **Paced Device:** A pacemaker is visible on the left side of the chest, likely implanted in the anterior axillary pouch.
+*   **Mediastinal Structures:** The mediastinum (the space between the lungs containing the heart, great vessels, trachea, and esophagus) appears within normal limits.
+*   **Lung Fields:** The lung fields are relatively clear, with no obvious consolidation, effusions, or masses.
+*   **Bones:** The bony structures of the ribs and clavicles appear intact.
+
+IMPRESSION:
+
+Cardiomegaly with a pacemaker in place. No acute pulmonary pathology is identified."
+val_00063,/kaggle/input/datasets/simhadrisadaram/mimic-cxr-dataset/official_data_iccv_final/files/p11/p11717909/s51326810/5fd8a518-4f42a2e8-6c946190-1901fd9e-b7fbcd08.jpg,Findings: Impression: Right PICC line tip is at the level of the right atrium and should be pulled back 3 cm to secure it position at the cavoatrial junction or above. Right basal atelectasis is unchanged associated with minimal amount of pleural effusion. There is no pneumothorax. No pulmonary congestion .,"FINDINGS:
+
+*   **Cardiac Device:** A cardiac device (likely a pacemaker or ICD) is present on the left chest wall. The leads are visible extending towards the heart.
+*   **Mediastinal Structures:** The mediastinum appears unremarkable.
+*   **Lungs:** The lungs are clear bilaterally. No obvious consolidation, pleural effusion, or pneumothorax is identified.
+*   **Heart Size:** The heart size appears within normal limits.
+*   **Bones:** The visualized bony structures are unremarkable.
+*   **Abdomen:** The abdominal structures are visible, and there are no obvious acute findings.
+
+IMPRESSION:
+
+The chest X-ray shows a cardiac device in place. The lungs are clear, and there are no acute findings."
+val_00144,/kaggle/input/datasets/simhadrisadaram/mimic-cxr-dataset/official_data_iccv_final/files/p14/p14290919/s51170595/3da8fb2d-0e0a1796-4b98b571-78e0bad7-04a32511.jpg,"Findings: Impression: There to prior chest radiographs since ___, most recently ___ and ___. Mild left lower lobe atelectasis and small left pleural effusion persists. Upper lungs clear. Normal postoperative cardiomediastinal silhouette. No pneumothorax.","FINDINGS:
+
+*   **Cardiac Silhouette:** The cardiac silhouette appears enlarged, suggesting cardiomegaly.
+*   **Mediastinal Structures:** The mediastinal structures are unremarkable.
+*   **Lungs:** The lungs are clear bilaterally, with no evidence of consolidation, pleural effusion, or pneumothorax.
+*   **Hila:** The hila are unremarkable.
+*   **Bones:** The visualized bony structures are intact.
+*   **Post-surgical changes:** There are surgical changes in the sternum, likely related to prior cardiac surgery.
+
+IMPRESSION:
+
+Cardiomegaly. No acute pulmonary process identified."
+val_00082,/kaggle/input/datasets/simhadrisadaram/mimic-cxr-dataset/official_data_iccv_final/files/p12/p12326452/s53211019/e4527afd-9522899b-f0226c68-901dccb8-e2d4eff4.jpg,"Findings: Compared to most recent prior exam, mild pulmonary edema has improved. Lung volumes are improved with minimal bibasilar atelectasis. No focal consolidation, pleural effusion, or pneumothorax is detected. There has been interval extubation. Right internal jugular catheter is in similar position with tip projecting at the level of the cavoatrial junction. Impression: Interval extubation and improved interstitial edema.","FINDINGS:
+
+*   **Portability:** The image is a portable chest X-ray.
+*   **Semi-erect position:** The patient is in a semi-erect position.
+*   **Central Venous Catheter:** A central venous catheter is present, likely in the superior vena cava.
+*   **Lung Fields:** The lung fields appear relatively clear, with no obvious large consolidations or effusions. There is some increased opacity in the lower lung zones, possibly representing atelectasis or fluid.
+*   **Heart Size:** The heart size appears within normal limits.
+*   **Mediastinum:** The mediastinum is unremarkable.
+*   **Bones:** The bony structures are intact.
+*   **Abdomen:** The abdominal structures are visible, with bowel loops seen in the upper abdomen.
+
+IMPRESSION:
+
+*   The patient is in a portable semi-erect chest X-ray.
+*   No acute cardiopulmonary process is identified.
+*   Consider further evaluation if clinical suspicion for pneumonia or other pulmonary pathology persists."
+val_00195,/kaggle/input/datasets/simhadrisadaram/mimic-cxr-dataset/official_data_iccv_final/files/p15/p15846912/s55127146/189951de-c5c0b41a-d14bcfd4-1e257166-1f89b5d0.jpg,"Findings: The heart is normal in size. The mediastinal and hilar contours appear within normal limits. Mildly prominent opacity in the right infrahilar region appears unchanged and is suspected to represent normal descending vascularity, which is unchanged and associated with slight leftward rotation of the heart. There are no pleural effusions or pneumothorax. Impression: No evidence of acute disease.","FINDINGS:
+*   The heart size is within normal limits.
+*   The mediastinal contours are unremarkable.
+*   The lungs are clear bilaterally, without evidence of focal consolidation, pleural effusion, or pneumothorax.
+*   The bony structures are intact.
+
+IMPRESSION:
+Normal chest X-ray."
+val_00126,/kaggle/input/datasets/simhadrisadaram/mimic-cxr-dataset/official_data_iccv_final/files/p13/p13714536/s57144065/5d5e53a8-06b5826c-f435abd4-e4e4a6e9-41384ae2.jpg,"Findings: Impression: Heart size and mediastinum are stable. Lungs are clear. There is no pleural effusion or pneumothorax. Overall no evidence of metastatic disease within the limitations of the study technique demonstrated. If clinically warranted, correlation with chest CT is to be considered.","FINDINGS:
+*   The heart size is normal.
+*   The mediastinum is unremarkable.
+*   The lungs are clear bilaterally, without evidence of consolidation, pleural effusion, or pneumothorax.
+*   The bony structures are intact.
+
+IMPRESSION:
+Normal chest X-ray."
+val_00057,/kaggle/input/datasets/simhadrisadaram/mimic-cxr-dataset/official_data_iccv_final/files/p11/p11529986/s50677500/18f9a05f-f2cd30f5-bb92443e-a96e29a2-2d10374b.jpg,"Findings: As compared to the prior examination dated ___, there has been no significant interval change. Low lung volumes resultant crowding of the bronchovascular structures. There is no lobar consolidation, pleural effusion, or pneumothorax. The heart size is within normal limits. A large hiatal hernia is again seen. Multiple known osseous metastases are poorly visualized on today's examination. Impression: Stable appearance of the chest with low lung volumes and a large hiatal hernia. No evidence for superimposed acute cardiopulmonary process.","FINDINGS:
+
+*   The heart size appears within normal limits.
+*   The mediastinum is unremarkable.
+*   The lungs are clear bilaterally, with no evidence of focal consolidation, pleural effusion, or pneumothorax.
+*   The visualized bony structures are intact.
+*   There is a mild dextroscoliosis of the thoracic spine.
+
+IMPRESSION:
+
+No acute cardiopulmonary abnormalities identified. Mild dextroscoliosis."
+val_00009,/kaggle/input/datasets/simhadrisadaram/mimic-cxr-dataset/official_data_iccv_final/files/p10/p10287742/s58092224/f2c7b3a4-c8299236-db971a34-5b06646b-233f91ae.jpg,"Findings: Impression: As compared to ___, there is unchanged evidence of mildly displaced right rib fractures. The right pneumothorax. Visualized on the CT examination from ___, is not visualized on the radiograph. No pleural effusions. No pulmonary edema. No pneumonia.","FINDINGS:
+*   The image is an AP portable chest X-ray.
+*   The heart size is normal.
+*   The mediastinum is unremarkable.
+*   The lungs are clear bilaterally.
+*   There is no evidence of pneumothorax or pleural effusion.
+*   The bony structures are intact.
+*   There are multiple lines and tubes present, likely related to the patient's medical condition and/or monitoring.
+
+IMPRESSION:
+Normal chest X-ray."

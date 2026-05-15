@@ -1,0 +1,161 @@
+case_id,question,reference_answer,retrieved_context,retrieved_case_ids
+val_00140,What are the main findings in this chest X-ray?,The lungs are clear. The cardiomediastinal silhouette is within normal limits. No acute osseous abnormalities.,"[Rank 1 | Case val_00317 | Score 17.2500]
+Findings: There are right lower lobe and left lower lobe consolidations as well as bilateral mild pleural effusions, suggestive of an infectious process. The heart size is normal. The mediastinal and hilar contours are unremarkable. There is no evidence of pneumothorax. The osseous structures are unremarkable. Impression: Right lower lobe and left lower lobe pneumonia.
+
+[Rank 2 | Case train_15135 | Score 17.2500]
+Findings: Impression: Patient has had median sternotomy. Heart is borderline enlarged, but pulmonary vasculature is normal and there is no pulmonary edema or pleural effusion. Trachea is deviated to the left and mildly indented by what is most likely a right thyroid nodule, perhaps containing calcification.
+
+[Rank 3 | Case val_00066 | Score 17.1250]
+Findings: Impression: In comparison with the study of ___, there again is mild enlargement of the cardiac silhouette with tortuosity of the aorta. No evidence of acute pneumonia, vascular congestion, or pleural effusion.","[""val_00317"", ""train_15135"", ""val_00066""]"
+val_00063,Is there evidence of support devices?,Yes. The report contains evidence related to support devices.,"[Rank 1 | Case train_35902 | Score 10.7500]
+Findings: Portable supine chest radiograph demonstrates low lung volumes, likely related to technique. There is retrocardiac opacity. The pulmonary vasculature is engorged. The cardiac silhouette is normal in size. The hila appear prominent, but unchanged. The mediastinal contours are otherwise grossly unremarkable. Impression: Limited chest radiograph demonstrates pulmonary vascular engorgement and patchy retrocardiac opacity. The possibility of mild CHF and/or a left lower lobe pneumonic infiltrate cannot be excluded. If clinically indcated, PA and lateral chest radiographs could help to better assess for a left lower lobe pneumonia.
+
+[Rank 2 | Case val_00248 | Score 10.1875]
+Findings: Impression:
+
+[Rank 3 | Case train_24148 | Score 10.0000]
+Findings: Impression: In comparison with the study of ___, the endotracheal tube and nasogastric tubes have been removed. The left hemidiaphragm is now a sharply seen and there is no substantial atelectasis in the retrocardiac region. No evidence of acute focal pneumonia.","[""train_35902"", ""val_00248"", ""train_24148""]"
+val_00153,Is there evidence of pneumothorax?,Yes. The report contains evidence related to pneumothorax.,"[Rank 1 | Case val_00110 | Score 13.4375]
+Findings: PA and lateral views of the chest provided. There is no focal consolidation, effusion, or pneumothorax. The cardiomediastinal silhouette is normal. Imaged osseous structures are intact. No free air below the right hemidiaphragm is seen. Impression: No acute intrathoracic process.
+
+[Rank 2 | Case train_22681 | Score 13.4375]
+Findings: PA and lateral views of the chest provided. There is no focal consolidation, effusion, or pneumothorax. The cardiomediastinal silhouette is normal. Imaged osseous structures are intact. No free air below the right hemidiaphragm is seen. Impression: No acute intrathoracic process.
+
+[Rank 3 | Case train_09103 | Score 13.3750]
+Findings: The lungs are clear. The cardiomediastinal silhouette is within normal limits. No acute osseous abnormalities. Impression: No acute cardiopulmonary process. ___, MD CC: DR. ___","[""val_00110"", ""train_22681"", ""train_09103""]"
+val_00244,Is there evidence of cardiomegaly?,Yes. The report contains evidence related to cardiomegaly.,"[Rank 1 | Case val_00175 | Score 12.6875]
+Findings: Impression: As compared to the previous radiograph, no relevant change is seen. Normal size of the cardiac silhouette. Normal hilar and mediastinal structures. No pleural effusions. No pneumonia, no pulmonary edema.
+
+[Rank 2 | Case val_00183 | Score 12.6875]
+Findings: The lungs are clear without focal consolidation. No pleural effusion or pneumothorax is seen. The aorta is calcified and tortuous. The cardiac silhouette is top-normal. Mild biapical pleural thickening is seen. Impression: No focal consolidation to suggest pneumonia.
+
+[Rank 3 | Case val_00222 | Score 12.6250]
+Findings: The cardiac and mediastinal silhouettes demonstrate calcification of the aortic arch but otherwise appear grossly unremarkable. There is slight blunting of the right costophrenic angle, probably representing changes of atelectasis. No definite consolidative process is seen. No other focal pulmonary opacity, pleural effusion, or evidence of pneumothorax. Examination of osseous structures demonstrate mild anterior shortening of a mid thoracic vertebral body, but are otherwise unremarkable. Impression: Probable atelectasis at the right lung base. No definite consolidation.","[""val_00175"", ""val_00183"", ""val_00222""]"
+val_00209,Is there evidence of fracture?,No. The report does not clearly mention evidence of fracture.,"[Rank 1 | Case val_00019 | Score 13.6875]
+Findings: Impression: In comparison with the study of ___ from an outside facility, there has been substantial decrease in the bilateral pulmonary opacifications. Monitoring and support devices have been removed. The cardiac silhouette is within normal limits. Mild prominence of the ascending and descending aorta raise the possibility of underlying hypertension. Some indistinctness of pulmonary vessels could reflect elevated pulmonary venous pressure. Are mild focal areas of opacification suggested at the bases. In view of the relatively low lung volumes, these could merely reflect areas of atelectasis. However, in the appropriate clinical setting, superimposed pneumonia could be considered.
+
+[Rank 2 | Case train_29635 | Score 13.0625]
+Findings: Impression: In comparison with the study of ___, there is little change and no evidence of acute cardiopulmonary disease. No pneumonia, vascular congestion, or pleural effusion. Substantial degenerative changes are again seen in the thoracic spine.
+
+[Rank 3 | Case train_39857 | Score 12.7500]
+Findings: Impression: As compared to the previous image, no relevant change is seen. The lung volumes are low. Borderline size of the cardiac silhouette. No pulmonary edema, no pneumonia, no pleural effusions. Hilar and mediastinal contours are unremarkable.","[""val_00019"", ""train_29635"", ""train_39857""]"
+val_00246,What are the main findings in this chest X-ray?,"The lungs are clear. There is no pleural effusion or pneumothorax. Lobulation of the mediastinal contour of the main pulmonary artery and the left hilus could be due to mild adenopathy. Any prior radiographs should be obtained to see if this is a new finding. If stability cannot be determined, I recommend repeat CXR in 4 weeks.","[Rank 1 | Case val_00317 | Score 17.2500]
+Findings: There are right lower lobe and left lower lobe consolidations as well as bilateral mild pleural effusions, suggestive of an infectious process. The heart size is normal. The mediastinal and hilar contours are unremarkable. There is no evidence of pneumothorax. The osseous structures are unremarkable. Impression: Right lower lobe and left lower lobe pneumonia.
+
+[Rank 2 | Case train_15135 | Score 17.2500]
+Findings: Impression: Patient has had median sternotomy. Heart is borderline enlarged, but pulmonary vasculature is normal and there is no pulmonary edema or pleural effusion. Trachea is deviated to the left and mildly indented by what is most likely a right thyroid nodule, perhaps containing calcification.
+
+[Rank 3 | Case val_00066 | Score 17.1250]
+Findings: Impression: In comparison with the study of ___, there again is mild enlargement of the cardiac silhouette with tortuosity of the aorta. No evidence of acute pneumonia, vascular congestion, or pleural effusion.","[""val_00317"", ""train_15135"", ""val_00066""]"
+val_00258,Is there evidence of pulmonary edema?,No. The report does not clearly mention evidence of pulmonary edema.,"[Rank 1 | Case train_35902 | Score 12.3125]
+Findings: Portable supine chest radiograph demonstrates low lung volumes, likely related to technique. There is retrocardiac opacity. The pulmonary vasculature is engorged. The cardiac silhouette is normal in size. The hila appear prominent, but unchanged. The mediastinal contours are otherwise grossly unremarkable. Impression: Limited chest radiograph demonstrates pulmonary vascular engorgement and patchy retrocardiac opacity. The possibility of mild CHF and/or a left lower lobe pneumonic infiltrate cannot be excluded. If clinically indcated, PA and lateral chest radiographs could help to better assess for a left lower lobe pneumonia.
+
+[Rank 2 | Case val_00317 | Score 12.0625]
+Findings: There are right lower lobe and left lower lobe consolidations as well as bilateral mild pleural effusions, suggestive of an infectious process. The heart size is normal. The mediastinal and hilar contours are unremarkable. There is no evidence of pneumothorax. The osseous structures are unremarkable. Impression: Right lower lobe and left lower lobe pneumonia.
+
+[Rank 3 | Case val_00258 | Score 12.0000]
+Findings: AP single view of the chest has been obtained with patient in sitting upright position. Analysis is performed in direct comparison with the next preceding similar study of ___. High-positioned diaphragms conceal major portion of cardiac silhouette, but significant cardiac enlargement is unlikely. The thoracic aorta is mildly widened and elongated but does not demonstrate any local contour abnormalities. The pulmonary vasculature is not congested. There exists bilateral plate thin atelectasis. There is no evidence of any new discrete pulmonary parenchymal infiltrate of pneumonic nature. Also, the lateral pleural sinuses are free, which excludes major pleural effusion. No pneumothorax identified in right apical area. A right internal jugular approach central venous line remains similar as on the preceding study. Impression: Bilateral basal plate atelectasis, high-positioned diaphragms, no evidence of new acute parenchymal infiltrates or pleural effusion. No pneumothorax.","[""train_35902"", ""val_00317"", ""val_00258""]"
+val_00118,Is there evidence of atelectasis?,Yes. The report contains evidence related to atelectasis.,"[Rank 1 | Case train_05488 | Score 12.5000]
+Findings: . There is no pleural effusion. The cardiac contour is of normal caliber. Impression:
+
+[Rank 2 | Case train_29200 | Score 12.4375]
+Findings: There are bibasilar opacities, left greater than right which have the appearance of atelectasis. Superiorly, the lungs are clear. The cardiomediastinal silhouette is within normal limits. No acute osseous abnormalities. Impression: Bibasilar opacities, likely atelectasis although infection cannot be entirely excluded. Otherwise unremarkable chest x-ray.
+
+[Rank 3 | Case train_01864 | Score 12.3750]
+Findings: Impression: No acute cardiopulmonary process. No aspiration or pneumonia.","[""train_05488"", ""train_29200"", ""train_01864""]"
+val_00199,Is there evidence of support devices?,Yes. The report contains evidence related to support devices.,"[Rank 1 | Case train_35902 | Score 10.7500]
+Findings: Portable supine chest radiograph demonstrates low lung volumes, likely related to technique. There is retrocardiac opacity. The pulmonary vasculature is engorged. The cardiac silhouette is normal in size. The hila appear prominent, but unchanged. The mediastinal contours are otherwise grossly unremarkable. Impression: Limited chest radiograph demonstrates pulmonary vascular engorgement and patchy retrocardiac opacity. The possibility of mild CHF and/or a left lower lobe pneumonic infiltrate cannot be excluded. If clinically indcated, PA and lateral chest radiographs could help to better assess for a left lower lobe pneumonia.
+
+[Rank 2 | Case val_00248 | Score 10.1875]
+Findings: Impression:
+
+[Rank 3 | Case train_24148 | Score 10.0000]
+Findings: Impression: In comparison with the study of ___, the endotracheal tube and nasogastric tubes have been removed. The left hemidiaphragm is now a sharply seen and there is no substantial atelectasis in the retrocardiac region. No evidence of acute focal pneumonia.","[""train_35902"", ""val_00248"", ""train_24148""]"
+val_00084,What is the impression of this chest X-ray?,The lung volumes are normal. Normal size of the cardiac silhouette. Normal hilar and mediastinal structures. No pulmonary edema. No pleural effusions. Borderline size of the cardiac silhouette. Elongation of the descending aorta.,"[Rank 1 | Case val_00042 | Score 17.3750]
+Findings: No focal consolidation is seen. Biapical pleural thickening is noted. No pleural effusion or pneumothorax is seen. The cardiac silhouette is top-normal. The aorta is calcified and tortuous. Old posterior lateral left ninth rib fracture was better seen on prior x-ray. Impression: No acute cardiopulmonary process.
+
+[Rank 2 | Case val_00317 | Score 17.3750]
+Findings: There are right lower lobe and left lower lobe consolidations as well as bilateral mild pleural effusions, suggestive of an infectious process. The heart size is normal. The mediastinal and hilar contours are unremarkable. There is no evidence of pneumothorax. The osseous structures are unremarkable. Impression: Right lower lobe and left lower lobe pneumonia.
+
+[Rank 3 | Case val_00274 | Score 17.3750]
+Findings: NG tube is in adequate position. There is no pleural effusion or pneumothorax. The lungs are clear. The mediastinal and cardiac contours are normal. CONCLUSION: NG tube is in adequate position. Impression:","[""val_00042"", ""val_00317"", ""val_00274""]"
+val_00195,Is there evidence of fracture?,No. The report does not clearly mention evidence of fracture.,"[Rank 1 | Case val_00019 | Score 13.6875]
+Findings: Impression: In comparison with the study of ___ from an outside facility, there has been substantial decrease in the bilateral pulmonary opacifications. Monitoring and support devices have been removed. The cardiac silhouette is within normal limits. Mild prominence of the ascending and descending aorta raise the possibility of underlying hypertension. Some indistinctness of pulmonary vessels could reflect elevated pulmonary venous pressure. Are mild focal areas of opacification suggested at the bases. In view of the relatively low lung volumes, these could merely reflect areas of atelectasis. However, in the appropriate clinical setting, superimposed pneumonia could be considered.
+
+[Rank 2 | Case train_29635 | Score 13.0625]
+Findings: Impression: In comparison with the study of ___, there is little change and no evidence of acute cardiopulmonary disease. No pneumonia, vascular congestion, or pleural effusion. Substantial degenerative changes are again seen in the thoracic spine.
+
+[Rank 3 | Case train_39857 | Score 12.7500]
+Findings: Impression: As compared to the previous image, no relevant change is seen. The lung volumes are low. Borderline size of the cardiac silhouette. No pulmonary edema, no pneumonia, no pleural effusions. Hilar and mediastinal contours are unremarkable.","[""val_00019"", ""train_29635"", ""train_39857""]"
+val_00063,Is there evidence of pulmonary edema?,No. The report does not clearly mention evidence of pulmonary edema.,"[Rank 1 | Case train_35902 | Score 12.3125]
+Findings: Portable supine chest radiograph demonstrates low lung volumes, likely related to technique. There is retrocardiac opacity. The pulmonary vasculature is engorged. The cardiac silhouette is normal in size. The hila appear prominent, but unchanged. The mediastinal contours are otherwise grossly unremarkable. Impression: Limited chest radiograph demonstrates pulmonary vascular engorgement and patchy retrocardiac opacity. The possibility of mild CHF and/or a left lower lobe pneumonic infiltrate cannot be excluded. If clinically indcated, PA and lateral chest radiographs could help to better assess for a left lower lobe pneumonia.
+
+[Rank 2 | Case val_00317 | Score 12.0625]
+Findings: There are right lower lobe and left lower lobe consolidations as well as bilateral mild pleural effusions, suggestive of an infectious process. The heart size is normal. The mediastinal and hilar contours are unremarkable. There is no evidence of pneumothorax. The osseous structures are unremarkable. Impression: Right lower lobe and left lower lobe pneumonia.
+
+[Rank 3 | Case val_00258 | Score 12.0000]
+Findings: AP single view of the chest has been obtained with patient in sitting upright position. Analysis is performed in direct comparison with the next preceding similar study of ___. High-positioned diaphragms conceal major portion of cardiac silhouette, but significant cardiac enlargement is unlikely. The thoracic aorta is mildly widened and elongated but does not demonstrate any local contour abnormalities. The pulmonary vasculature is not congested. There exists bilateral plate thin atelectasis. There is no evidence of any new discrete pulmonary parenchymal infiltrate of pneumonic nature. Also, the lateral pleural sinuses are free, which excludes major pleural effusion. No pneumothorax identified in right apical area. A right internal jugular approach central venous line remains similar as on the preceding study. Impression: Bilateral basal plate atelectasis, high-positioned diaphragms, no evidence of new acute parenchymal infiltrates or pleural effusion. No pneumothorax.","[""train_35902"", ""val_00317"", ""val_00258""]"
+val_00260,What are the main findings in this chest X-ray?,The lungs are clear without focal consolidation. No pleural effusion or pneumothorax is seen. The cardiac and mediastinal silhouettes are unremarkable.,"[Rank 1 | Case val_00317 | Score 17.2500]
+Findings: There are right lower lobe and left lower lobe consolidations as well as bilateral mild pleural effusions, suggestive of an infectious process. The heart size is normal. The mediastinal and hilar contours are unremarkable. There is no evidence of pneumothorax. The osseous structures are unremarkable. Impression: Right lower lobe and left lower lobe pneumonia.
+
+[Rank 2 | Case train_15135 | Score 17.2500]
+Findings: Impression: Patient has had median sternotomy. Heart is borderline enlarged, but pulmonary vasculature is normal and there is no pulmonary edema or pleural effusion. Trachea is deviated to the left and mildly indented by what is most likely a right thyroid nodule, perhaps containing calcification.
+
+[Rank 3 | Case val_00066 | Score 17.1250]
+Findings: Impression: In comparison with the study of ___, there again is mild enlargement of the cardiac silhouette with tortuosity of the aorta. No evidence of acute pneumonia, vascular congestion, or pleural effusion.","[""val_00317"", ""train_15135"", ""val_00066""]"
+val_00025,Is there evidence of pulmonary edema?,No. The report does not clearly mention evidence of pulmonary edema.,"[Rank 1 | Case train_35902 | Score 12.3125]
+Findings: Portable supine chest radiograph demonstrates low lung volumes, likely related to technique. There is retrocardiac opacity. The pulmonary vasculature is engorged. The cardiac silhouette is normal in size. The hila appear prominent, but unchanged. The mediastinal contours are otherwise grossly unremarkable. Impression: Limited chest radiograph demonstrates pulmonary vascular engorgement and patchy retrocardiac opacity. The possibility of mild CHF and/or a left lower lobe pneumonic infiltrate cannot be excluded. If clinically indcated, PA and lateral chest radiographs could help to better assess for a left lower lobe pneumonia.
+
+[Rank 2 | Case val_00317 | Score 12.0625]
+Findings: There are right lower lobe and left lower lobe consolidations as well as bilateral mild pleural effusions, suggestive of an infectious process. The heart size is normal. The mediastinal and hilar contours are unremarkable. There is no evidence of pneumothorax. The osseous structures are unremarkable. Impression: Right lower lobe and left lower lobe pneumonia.
+
+[Rank 3 | Case val_00258 | Score 12.0000]
+Findings: AP single view of the chest has been obtained with patient in sitting upright position. Analysis is performed in direct comparison with the next preceding similar study of ___. High-positioned diaphragms conceal major portion of cardiac silhouette, but significant cardiac enlargement is unlikely. The thoracic aorta is mildly widened and elongated but does not demonstrate any local contour abnormalities. The pulmonary vasculature is not congested. There exists bilateral plate thin atelectasis. There is no evidence of any new discrete pulmonary parenchymal infiltrate of pneumonic nature. Also, the lateral pleural sinuses are free, which excludes major pleural effusion. No pneumothorax identified in right apical area. A right internal jugular approach central venous line remains similar as on the preceding study. Impression: Bilateral basal plate atelectasis, high-positioned diaphragms, no evidence of new acute parenchymal infiltrates or pleural effusion. No pneumothorax.","[""train_35902"", ""val_00317"", ""val_00258""]"
+val_00066,What are the main findings in this chest X-ray?,"Findings: Impression: In comparison with the study of ___, there again is mild enlargement of the cardiac silhouette with tortuosity of the aorta. No evidence of acute pneumonia, vascular congestion, or pleural effusion.","[Rank 1 | Case val_00317 | Score 17.2500]
+Findings: There are right lower lobe and left lower lobe consolidations as well as bilateral mild pleural effusions, suggestive of an infectious process. The heart size is normal. The mediastinal and hilar contours are unremarkable. There is no evidence of pneumothorax. The osseous structures are unremarkable. Impression: Right lower lobe and left lower lobe pneumonia.
+
+[Rank 2 | Case train_15135 | Score 17.2500]
+Findings: Impression: Patient has had median sternotomy. Heart is borderline enlarged, but pulmonary vasculature is normal and there is no pulmonary edema or pleural effusion. Trachea is deviated to the left and mildly indented by what is most likely a right thyroid nodule, perhaps containing calcification.
+
+[Rank 3 | Case val_00066 | Score 17.1250]
+Findings: Impression: In comparison with the study of ___, there again is mild enlargement of the cardiac silhouette with tortuosity of the aorta. No evidence of acute pneumonia, vascular congestion, or pleural effusion.","[""val_00317"", ""train_15135"", ""val_00066""]"
+val_00175,What is the impression of this chest X-ray?,"As compared to the previous radiograph, no relevant change is seen. Normal size of the cardiac silhouette. Normal hilar and mediastinal structures. No pleural effusions. No pneumonia, no pulmonary edema.","[Rank 1 | Case val_00042 | Score 17.3750]
+Findings: No focal consolidation is seen. Biapical pleural thickening is noted. No pleural effusion or pneumothorax is seen. The cardiac silhouette is top-normal. The aorta is calcified and tortuous. Old posterior lateral left ninth rib fracture was better seen on prior x-ray. Impression: No acute cardiopulmonary process.
+
+[Rank 2 | Case val_00317 | Score 17.3750]
+Findings: There are right lower lobe and left lower lobe consolidations as well as bilateral mild pleural effusions, suggestive of an infectious process. The heart size is normal. The mediastinal and hilar contours are unremarkable. There is no evidence of pneumothorax. The osseous structures are unremarkable. Impression: Right lower lobe and left lower lobe pneumonia.
+
+[Rank 3 | Case val_00274 | Score 17.3750]
+Findings: NG tube is in adequate position. There is no pleural effusion or pneumothorax. The lungs are clear. The mediastinal and cardiac contours are normal. CONCLUSION: NG tube is in adequate position. Impression:","[""val_00042"", ""val_00317"", ""val_00274""]"
+val_00124,Is there evidence of fracture?,No. The report does not clearly mention evidence of fracture.,"[Rank 1 | Case val_00019 | Score 13.6875]
+Findings: Impression: In comparison with the study of ___ from an outside facility, there has been substantial decrease in the bilateral pulmonary opacifications. Monitoring and support devices have been removed. The cardiac silhouette is within normal limits. Mild prominence of the ascending and descending aorta raise the possibility of underlying hypertension. Some indistinctness of pulmonary vessels could reflect elevated pulmonary venous pressure. Are mild focal areas of opacification suggested at the bases. In view of the relatively low lung volumes, these could merely reflect areas of atelectasis. However, in the appropriate clinical setting, superimposed pneumonia could be considered.
+
+[Rank 2 | Case train_29635 | Score 13.0625]
+Findings: Impression: In comparison with the study of ___, there is little change and no evidence of acute cardiopulmonary disease. No pneumonia, vascular congestion, or pleural effusion. Substantial degenerative changes are again seen in the thoracic spine.
+
+[Rank 3 | Case train_39857 | Score 12.7500]
+Findings: Impression: As compared to the previous image, no relevant change is seen. The lung volumes are low. Borderline size of the cardiac silhouette. No pulmonary edema, no pneumonia, no pleural effusions. Hilar and mediastinal contours are unremarkable.","[""val_00019"", ""train_29635"", ""train_39857""]"
+val_00140,Is there evidence of support devices?,No. The report does not clearly mention evidence of support devices.,"[Rank 1 | Case train_35902 | Score 10.7500]
+Findings: Portable supine chest radiograph demonstrates low lung volumes, likely related to technique. There is retrocardiac opacity. The pulmonary vasculature is engorged. The cardiac silhouette is normal in size. The hila appear prominent, but unchanged. The mediastinal contours are otherwise grossly unremarkable. Impression: Limited chest radiograph demonstrates pulmonary vascular engorgement and patchy retrocardiac opacity. The possibility of mild CHF and/or a left lower lobe pneumonic infiltrate cannot be excluded. If clinically indcated, PA and lateral chest radiographs could help to better assess for a left lower lobe pneumonia.
+
+[Rank 2 | Case val_00248 | Score 10.1875]
+Findings: Impression:
+
+[Rank 3 | Case train_24148 | Score 10.0000]
+Findings: Impression: In comparison with the study of ___, the endotracheal tube and nasogastric tubes have been removed. The left hemidiaphragm is now a sharply seen and there is no substantial atelectasis in the retrocardiac region. No evidence of acute focal pneumonia.","[""train_35902"", ""val_00248"", ""train_24148""]"
+val_00260,Is there evidence of pulmonary edema?,No. The report does not clearly mention evidence of pulmonary edema.,"[Rank 1 | Case train_35902 | Score 12.3125]
+Findings: Portable supine chest radiograph demonstrates low lung volumes, likely related to technique. There is retrocardiac opacity. The pulmonary vasculature is engorged. The cardiac silhouette is normal in size. The hila appear prominent, but unchanged. The mediastinal contours are otherwise grossly unremarkable. Impression: Limited chest radiograph demonstrates pulmonary vascular engorgement and patchy retrocardiac opacity. The possibility of mild CHF and/or a left lower lobe pneumonic infiltrate cannot be excluded. If clinically indcated, PA and lateral chest radiographs could help to better assess for a left lower lobe pneumonia.
+
+[Rank 2 | Case val_00317 | Score 12.0625]
+Findings: There are right lower lobe and left lower lobe consolidations as well as bilateral mild pleural effusions, suggestive of an infectious process. The heart size is normal. The mediastinal and hilar contours are unremarkable. There is no evidence of pneumothorax. The osseous structures are unremarkable. Impression: Right lower lobe and left lower lobe pneumonia.
+
+[Rank 3 | Case val_00258 | Score 12.0000]
+Findings: AP single view of the chest has been obtained with patient in sitting upright position. Analysis is performed in direct comparison with the next preceding similar study of ___. High-positioned diaphragms conceal major portion of cardiac silhouette, but significant cardiac enlargement is unlikely. The thoracic aorta is mildly widened and elongated but does not demonstrate any local contour abnormalities. The pulmonary vasculature is not congested. There exists bilateral plate thin atelectasis. There is no evidence of any new discrete pulmonary parenchymal infiltrate of pneumonic nature. Also, the lateral pleural sinuses are free, which excludes major pleural effusion. No pneumothorax identified in right apical area. A right internal jugular approach central venous line remains similar as on the preceding study. Impression: Bilateral basal plate atelectasis, high-positioned diaphragms, no evidence of new acute parenchymal infiltrates or pleural effusion. No pneumothorax.","[""train_35902"", ""val_00317"", ""val_00258""]"
+val_00279,Is there evidence of pleural effusion?,Yes. The report contains evidence related to pleural effusion.,"[Rank 1 | Case val_00211 | Score 11.9375]
+Findings: PA and lateral views of the chest. Moderate cardiomegaly is unchanged. Calcification in the aortic knob is unchanged. Compared to study of ___, the pulmonary edema has resolved. There is no focal consolidation or pleural effusion or pneumothorax. There is mild scarring at the apices. Impression: No acute cardiopulmonary process. Moderate cardiomegaly.
+
+[Rank 2 | Case train_03519 | Score 11.9375]
+Findings: The lungs are clear. The cardiomediastinal silhouette is within normal limits. No acute osseous abnormalities. Impression: No acute cardiopulmonary process, no focal consolidation.
+
+[Rank 3 | Case val_00327 | Score 11.8125]
+Findings: Left basal platelike atelectasis. Otherwise lungs are clear. No signs of pneumonia or edema. No effusion or pneumothorax. Cardiomediastinal silhouette is stable. Bony structures are intact. No free air below the right hemidiaphragm. Impression: No acute intrathoracic process.","[""val_00211"", ""train_03519"", ""val_00327""]"

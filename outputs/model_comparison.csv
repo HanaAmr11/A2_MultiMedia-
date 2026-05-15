@@ -1,0 +1,3 @@
+Model,Model Type,Used For,Input,Output,Strengths,Limitations
+MedGemma,Medical vision-language generative model,Report generation and QA answer generation,"Chest X-ray image + prompt, or text prompt with retrieved context",Structured report or grounded answer,Generates medical-style text and can answer questions from retrieved context,Can hallucinate if not grounded; requires high GPU memory
+ColPali,Vision-language retrieval model,RAG retrieval,Question text and chest X-ray image embeddings,Retrieved image/report cases with similarity scores,Useful for multimodal retrieval and grounding QA answers,Cannot generate reports or answers directly; must be paired with MedGemma

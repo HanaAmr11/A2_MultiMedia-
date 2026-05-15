@@ -1,0 +1,21 @@
+question,true_case_id,retrieved_case_ids,hit_at_5
+What are the main findings in this chest X-ray?,val_00140,"['val_00317', 'train_15135', 'val_00066', 'train_24382', 'train_36376']",0
+Is there evidence of support devices?,val_00063,"['train_35902', 'val_00248', 'train_24148', 'val_00320', 'val_00075']",0
+Is there evidence of pneumothorax?,val_00153,"['val_00110', 'train_22681', 'train_09103', 'train_10146', 'val_00066']",0
+Is there evidence of cardiomegaly?,val_00244,"['val_00175', 'val_00183', 'val_00222', 'val_00176', 'val_00124']",0
+Is there evidence of fracture?,val_00209,"['val_00019', 'train_29635', 'train_39857', 'val_00057', 'val_00327']",0
+What are the main findings in this chest X-ray?,val_00246,"['val_00317', 'train_15135', 'val_00066', 'train_24382', 'train_36376']",0
+Is there evidence of pulmonary edema?,val_00258,"['train_35902', 'val_00317', 'val_00258', 'val_00167', 'val_00244']",1
+Is there evidence of atelectasis?,val_00118,"['train_05488', 'train_29200', 'train_01864', 'train_36376', 'val_00211']",0
+Is there evidence of support devices?,val_00199,"['train_35902', 'val_00248', 'train_24148', 'val_00320', 'val_00075']",0
+What is the impression of this chest X-ray?,val_00084,"['val_00042', 'val_00317', 'val_00274', 'val_00316', 'val_00066']",0
+Is there evidence of fracture?,val_00195,"['val_00019', 'train_29635', 'train_39857', 'val_00057', 'val_00327']",0
+Is there evidence of pulmonary edema?,val_00063,"['train_35902', 'val_00317', 'val_00258', 'val_00167', 'val_00244']",0
+What are the main findings in this chest X-ray?,val_00260,"['val_00317', 'train_15135', 'val_00066', 'train_24382', 'train_36376']",0
+Is there evidence of pulmonary edema?,val_00025,"['train_35902', 'val_00317', 'val_00258', 'val_00167', 'val_00244']",0
+What are the main findings in this chest X-ray?,val_00066,"['val_00317', 'train_15135', 'val_00066', 'train_24382', 'train_36376']",1
+What is the impression of this chest X-ray?,val_00175,"['val_00042', 'val_00317', 'val_00274', 'val_00316', 'val_00066']",0
+Is there evidence of fracture?,val_00124,"['val_00019', 'train_29635', 'train_39857', 'val_00057', 'val_00327']",0
+Is there evidence of support devices?,val_00140,"['train_35902', 'val_00248', 'train_24148', 'val_00320', 'val_00075']",0
+Is there evidence of pulmonary edema?,val_00260,"['train_35902', 'val_00317', 'val_00258', 'val_00167', 'val_00244']",0
+Is there evidence of pleural effusion?,val_00279,"['val_00211', 'train_03519', 'val_00327', 'val_00116', 'val_00317']",0

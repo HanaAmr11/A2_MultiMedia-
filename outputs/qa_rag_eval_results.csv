@@ -1,0 +1,73 @@
+case_id,question,reference_answer,predicted_answer,token_f1,retrieved_case_ids
+val_00140,What are the main findings in this chest X-ray?,The lungs are clear. The cardiomediastinal silhouette is within normal limits. No acute osseous abnormalities.,"ANSWER:
+Right lower lobe and left lower lobe consolidations as well as bilateral mild pleural effusions, suggestive of an infectious process.
+EVIDENCE:
+Findings: There are right lower lobe and left lower lobe consolidations as well as bilateral mild pleural effusions, suggestive of an infectious process. The heart size is normal. The mediastinal and hilar contours are unremarkable. There is no evidence of pneumothorax. The osseous structures are unremarkable.
+LIMITATION:
+The retrieved context is insufficient.",0.22641509433962267,"[""val_00317"", ""train_15135"", ""val_00066""]"
+val_00063,Is there evidence of support devices?,Yes. The report contains evidence related to support devices.,"ANSWER:
+EVIDENCE: The endotracheal tube and nasogastric tubes have been removed.
+LIMITATION: The retrieved context is insufficient.",0.16,"[""train_35902"", ""val_00248"", ""train_24148""]"
+val_00153,Is there evidence of pneumothorax?,Yes. The report contains evidence related to pneumothorax.,"ANSWER:
+EVIDENCE: No
+LIMITATION: The retrieved context is insufficient.",0.23529411764705882,"[""val_00110"", ""train_22681"", ""train_09103""]"
+val_00244,Is there evidence of cardiomegaly?,Yes. The report contains evidence related to cardiomegaly.,"ANSWER:
+EVIDENCE: The cardiac silhouette is top-normal.
+LIMITATION: The retrieved context is insufficient.",0.2,"[""val_00175"", ""val_00183"", ""val_00222""]"
+val_00209,Is there evidence of fracture?,No. The report does not clearly mention evidence of fracture.,"ANSWER:
+EVIDENCE: No
+LIMITATION: The retrieved context is insufficient.",0.3157894736842105,"[""val_00019"", ""train_29635"", ""train_39857""]"
+val_00246,What are the main findings in this chest X-ray?,"The lungs are clear. There is no pleural effusion or pneumothorax. Lobulation of the mediastinal contour of the main pulmonary artery and the left hilus could be due to mild adenopathy. Any prior radiographs should be obtained to see if this is a new finding. If stability cannot be determined, I recommend repeat CXR in 4 weeks.","ANSWER:
+Right lower lobe and left lower lobe consolidations as well as bilateral mild pleural effusions, suggestive of an infectious process.
+EVIDENCE:
+Findings: There are right lower lobe and left lower lobe consolidations as well as bilateral mild pleural effusions, suggestive of an infectious process. The heart size is normal. The mediastinal and hilar contours are unremarkable. There is no evidence of pneumothorax. The osseous structures are unremarkable.
+LIMITATION:
+The retrieved context is insufficient.",0.27586206896551724,"[""val_00317"", ""train_15135"", ""val_00066""]"
+val_00258,Is there evidence of pulmonary edema?,No. The report does not clearly mention evidence of pulmonary edema.,"ANSWER:
+EVIDENCE: Pulmonary vascular engorgement
+LIMITATION: The retrieved context is insufficient.",0.2727272727272727,"[""train_35902"", ""val_00317"", ""val_00258""]"
+val_00118,Is there evidence of atelectasis?,Yes. The report contains evidence related to atelectasis.,"ANSWER:
+EVIDENCE: There are bibasilar opacities, left greater than right which have the appearance of atelectasis.
+LIMITATION: The retrieved context is insufficient.",0.20689655172413796,"[""train_05488"", ""train_29200"", ""train_01864""]"
+val_00199,Is there evidence of support devices?,Yes. The report contains evidence related to support devices.,"ANSWER:
+EVIDENCE: The endotracheal tube and nasogastric tubes have been removed.
+LIMITATION: The retrieved context is insufficient.",0.16,"[""train_35902"", ""val_00248"", ""train_24148""]"
+val_00084,What is the impression of this chest X-ray?,The lung volumes are normal. Normal size of the cardiac silhouette. Normal hilar and mediastinal structures. No pulmonary edema. No pleural effusions. Borderline size of the cardiac silhouette. Elongation of the descending aorta.,"ANSWER: No acute cardiopulmonary process.
+EVIDENCE: No focal consolidation is seen. Biapical pleural thickening is noted. No pleural effusion or pneumothorax is seen. The cardiac silhouette is top-normal. The aorta is calcified and tortuous. Old posterior lateral left ninth rib fracture was better seen on prior x-ray.
+LIMITATION: The retrieved context is insufficient.",0.24615384615384617,"[""val_00042"", ""val_00317"", ""val_00274""]"
+val_00195,Is there evidence of fracture?,No. The report does not clearly mention evidence of fracture.,"ANSWER:
+EVIDENCE: No
+LIMITATION: The retrieved context is insufficient.",0.3157894736842105,"[""val_00019"", ""train_29635"", ""train_39857""]"
+val_00063,Is there evidence of pulmonary edema?,No. The report does not clearly mention evidence of pulmonary edema.,"ANSWER:
+EVIDENCE: Pulmonary vascular engorgement
+LIMITATION: The retrieved context is insufficient.",0.2727272727272727,"[""train_35902"", ""val_00317"", ""val_00258""]"
+val_00260,What are the main findings in this chest X-ray?,The lungs are clear without focal consolidation. No pleural effusion or pneumothorax is seen. The cardiac and mediastinal silhouettes are unremarkable.,"ANSWER:
+Right lower lobe and left lower lobe consolidations as well as bilateral mild pleural effusions, suggestive of an infectious process.
+EVIDENCE:
+Findings: There are right lower lobe and left lower lobe consolidations as well as bilateral mild pleural effusions, suggestive of an infectious process. The heart size is normal. The mediastinal and hilar contours are unremarkable. There is no evidence of pneumothorax. The osseous structures are unremarkable.
+LIMITATION:
+The retrieved context is insufficient.",0.3103448275862069,"[""val_00317"", ""train_15135"", ""val_00066""]"
+val_00025,Is there evidence of pulmonary edema?,No. The report does not clearly mention evidence of pulmonary edema.,"ANSWER:
+EVIDENCE: Pulmonary vascular engorgement
+LIMITATION: The retrieved context is insufficient.",0.2727272727272727,"[""train_35902"", ""val_00317"", ""val_00258""]"
+val_00066,What are the main findings in this chest X-ray?,"Findings: Impression: In comparison with the study of ___, there again is mild enlargement of the cardiac silhouette with tortuosity of the aorta. No evidence of acute pneumonia, vascular congestion, or pleural effusion.","ANSWER:
+Right lower lobe and left lower lobe consolidations as well as bilateral mild pleural effusions, suggestive of an infectious process.
+EVIDENCE:
+Findings: There are right lower lobe and left lower lobe consolidations as well as bilateral mild pleural effusions, suggestive of an infectious process. The heart size is normal. The mediastinal and hilar contours are unremarkable. There is no evidence of pneumothorax. The osseous structures are unremarkable.
+LIMITATION:
+The retrieved context is insufficient.",0.276923076923077,"[""val_00317"", ""train_15135"", ""val_00066""]"
+val_00175,What is the impression of this chest X-ray?,"As compared to the previous radiograph, no relevant change is seen. Normal size of the cardiac silhouette. Normal hilar and mediastinal structures. No pleural effusions. No pneumonia, no pulmonary edema.","ANSWER: No acute cardiopulmonary process.
+EVIDENCE: No focal consolidation is seen. Biapical pleural thickening is noted. No pleural effusion or pneumothorax is seen. The cardiac silhouette is top-normal. The aorta is calcified and tortuous. Old posterior lateral left ninth rib fracture was better seen on prior x-ray.
+LIMITATION: The retrieved context is insufficient.",0.2647058823529412,"[""val_00042"", ""val_00317"", ""val_00274""]"
+val_00124,Is there evidence of fracture?,No. The report does not clearly mention evidence of fracture.,"ANSWER:
+EVIDENCE: No
+LIMITATION: The retrieved context is insufficient.",0.3157894736842105,"[""val_00019"", ""train_29635"", ""train_39857""]"
+val_00140,Is there evidence of support devices?,No. The report does not clearly mention evidence of support devices.,"ANSWER:
+EVIDENCE: The endotracheal tube and nasogastric tubes have been removed.
+LIMITATION: The retrieved context is insufficient.",0.14814814814814814,"[""train_35902"", ""val_00248"", ""train_24148""]"
+val_00260,Is there evidence of pulmonary edema?,No. The report does not clearly mention evidence of pulmonary edema.,"ANSWER:
+EVIDENCE: Pulmonary vascular engorgement
+LIMITATION: The retrieved context is insufficient.",0.2727272727272727,"[""train_35902"", ""val_00317"", ""val_00258""]"
+val_00279,Is there evidence of pleural effusion?,Yes. The report contains evidence related to pleural effusion.,"ANSWER:
+EVIDENCE: No pleural effusion
+LIMITATION: The retrieved context is insufficient.",0.39999999999999997,"[""val_00211"", ""train_03519"", ""val_00327""]"
